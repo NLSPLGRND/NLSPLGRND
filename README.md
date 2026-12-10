@@ -21,7 +21,7 @@ Budget? Nudge it. Judge it.
 
 [**Budgeteer**](https://minimumviabletools.github.io/Budgeteer/) is a project budget calculator for the early, playful phase of budgeting, before a plan moves into a heavy enterprise solution. Add what the project needs, see at once if plan and budget fit together, and get a narrative summary for each scenario.
 
-[![Budgeteer: the plan in the max scenario, its summary, the switch to the stretch scenario and the cost chart](assets/budgeteer-demo.gif)](https://minimumviabletools.github.io/Budgeteer/)
+[![Budgeteer: the plan in the stretch scenario, the switch to the max scenario with its summary, the switch back to stretch and the cost chart](assets/budgeteer-demo.gif)](https://minimumviabletools.github.io/Budgeteer/)
 
 ```
 resources   cards for staff, freelancers, subscriptions and one-time costs
